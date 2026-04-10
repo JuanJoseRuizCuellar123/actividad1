@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">actividad1</string>
+    <string name="txt_inicio_nombre">TextView</string>
+    <string name="txt_inicio_de_sesion">inicio de sesion</string>
+</resources>
